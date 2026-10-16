@@ -38,7 +38,7 @@ bot = commands.Bot(command_prefix="!", intents=intents)
 # ============================================
 MAX_RESULTS = 10
 PANEL_COLOR = 0x6366f1
-LOGO_URL = "https://cdn.discordapp.com/attachments/1477415267452719208/1543881553220997240/favicon-32x32.png"
+LOGO_URL = "https://cdn.discordapp.com/attachments/1477415267452719208/1560771831722414153/hydra.png?ex=6ad3ed8a&is=6ad29c0a&hm=abe06ebbbaa5f9b79aa7c16727bebefea989e4eeeb82f4e164e6aa6d71d3042a&"
 
 # ============================================
 # STATS
