@@ -266,7 +266,7 @@ class SearchModal(Modal, title="🔍 Recherche Marauder"):
         use_search(uid)
         
         if status != 200:
-            return await loading.edit(embed=discord.Embed(title=f"❌ Erreur API {status}", color=0xef4444))
+            return await loading.edit(embed=discord.Embed(title=f"❌ Erreur Marauder API {status}", color=0xef4444))
         
         results = data.get("data", {}).get("results", [])
         if not results:
